@@ -17,7 +17,7 @@ export default function Dashboard({ resumo, projetos, tarefas, atividades }) {
   return (
     <Shell title="Visão geral" subtitle={hoje} acoes={<Link href="/tarefas" className="btn">+ Nova tarefa</Link>}>
       <div className="alert alert-ok">
-        ✅ <strong>Estratégia:</strong> somente meios <strong>GRATUITOS</strong> (Compras.gov.br / SICAF). MOGI descartada por exigir BBMNET pago. Radar diário automático ativo às 8h — monitorando novas oportunidades gratuitas.
+        ✅ <strong>Nova estratégia:</strong> <strong>venda proativa</strong> — CATÁLOGO-SOLUÇÕES pronto (2 sistemas + e-mail + 13 órgãos alvo). Licitações são revenda; abordar órgãos diretamente com demonstração online. Radar gratuito segue ativo às 8h.
       </div>
 
       <div className="grid g4">
